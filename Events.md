@@ -1,0 +1,5 @@
+# Widget Events
+
+| Name             | Parameters          | Returns                | Description                                                                                                                                                                                         |
+|------------------|---------------------|------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| attributeChanged | self, {name, value} | [optional] forceRedraw | Thrown when a widget attribute gets changed via "Widget.set()". Depending on the attribute, forceRedraw returns a boolean value, determining whether the parent container should be redrawn or not. |
